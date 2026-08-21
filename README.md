@@ -27,7 +27,9 @@ Module style also works:
 #figchild.canvas(figchild.fc-bee())
 ```
 
-## The 561 figures
+## The 561 figures 
+
+![example.png](example.png)
 
 Every macro `\fc…` of the original package maps 1:1 to a function `fc-…`
 (kebab-case): `\fcOwlA` → `fc-owl-a`, `\fcIceCreamA` → `fc-ice-cream-a`,
